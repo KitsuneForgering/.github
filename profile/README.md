@@ -24,7 +24,6 @@ We build apps and desktop extensions for [Omarchy](https://omarchy.org/). If you
 | [OmaMovie](https://github.com/KitsuneForgering/OmaMovie) | Try a video editor for Omarchy: import media, arrange clips, preview a timeline, and export MP4. It is under development. | [Try the editor](https://github.com/KitsuneForgering/OmaMovie#try-the-editor) |
 | [Sword Art Omarchy](https://github.com/KitsuneForgering/omarchy-sword-art-theme) | Apply a Sword Art Online–inspired theme to Omarchy 4. This is a fan project. | [Compatibility and installation](https://github.com/KitsuneForgering/omarchy-sword-art-theme#install) |
 | [Omarchy Glass](https://github.com/KitsuneForgering/omarchy-glass) | Add a translucent bar and menu to the Omarchy shell. The plugin requires Omarchy 4.0.4 or newer. | [Install the plugin](https://github.com/KitsuneForgering/omarchy-glass#install) |
-| [Widget on Glass](https://github.com/KitsuneForgering/Widget-on-glass) | Try the glass treatment across more shell surfaces. Its full installer patches an Omarchy source checkout and uses `sudo` to link it. This is a pilot tested on specific versions. | [Compare the two install paths](https://github.com/KitsuneForgering/Widget-on-glass#two-ways-to-use-it) |
 
 Each project README has its own requirements and setup steps. Start there before installing, especially for OmaVM's virtualization dependencies and OmaMovie's build dependencies.
 
